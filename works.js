@@ -1,5 +1,65 @@
 window.WORKS = [
  {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/3d Energy Infographics.jpg",
+  "title": "3d Energy Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Black Mask Infographics.jpg",
+  "title": "Black Mask Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Core Med Science Infographics.jpg",
+  "title": "Core Med Science Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Ghost Infographics.jpg",
+  "title": "Ghost Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Las Ricas Infographics.jpg",
+  "title": "Las Ricas Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Natures Answer Infographics.jpg",
+  "title": "Natures Answer Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Purely Inspired Infographics.jpg",
+  "title": "Purely Inspired Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Raw Infographics.jpg",
+  "title": "Raw Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Sabra Infographics.jpg",
+  "title": "Sabra Infographics"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Infographics",
+  "img": "images/E-commerce Design/Infographics/Sundays For Dogs Infographics.jpg",
+  "title": "Sundays For Dogs Infographics"
+ },
+ {
   "cat": "Email Design",
   "sub": "",
   "img": "images/Email Design/Peak Pulse Fitness.png",
