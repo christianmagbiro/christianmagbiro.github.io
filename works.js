@@ -1,6 +1,54 @@
 window.WORKS = [
  {
   "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/3d Energy Premium A+.jpg",
+  "title": "3d Energy Premium A+"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/Achim Basic A+.jpg",
+  "title": "Achim Basic A+"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/Blackmask Premium A+.jpg",
+  "title": "Blackmask Premium A+"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/Core Med Science Premium A+.jpg",
+  "title": "Core Med Science Premium A+"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/Ghost Premium A+.jpg",
+  "title": "Ghost Premium A+"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/Prosupps Premium A+.jpg",
+  "title": "Prosupps Premium A+"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/Sabra Basic A+.jpg",
+  "title": "Sabra Basic A+"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "A+",
+  "img": "images/E-commerce Design/A+/Sundays For Dogs Premium A+.jpg",
+  "title": "Sundays For Dogs Premium A+"
+ },
+ {
+  "cat": "E-commerce Design",
   "sub": "Infographics",
   "img": "images/E-commerce Design/Infographics/3d Energy Infographics.jpg",
   "title": "3d Energy Infographics"
