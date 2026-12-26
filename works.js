@@ -1,11 +1,5 @@
 window.WORKS = [
  {
-  "cat": "E-commerce Design",
-  "sub": "A+",
-  "img": "images/E-commerce Design/A+/NF.jpg",
-  "title": "NF"
- },
- {
   "cat": "Email Design",
   "sub": "",
   "img": "images/Email Design/Peak Pulse Fitness.png",
