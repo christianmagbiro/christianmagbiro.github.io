@@ -10,5 +10,47 @@ window.WORKS = [
   "sub": "Infographics",
   "img": "images/E-commerce Design/Infographics/Ghost Infographics.jpg",
   "title": "Ghost Infographics"
+ },
+ {
+  "cat": "Logo",
+  "sub": "",
+  "img": "images/Logo/4 Mountain Hiking.png",
+  "title": "Mountain Hiking"
+ },
+ {
+  "cat": "Logo",
+  "sub": "",
+  "img": "images/Logo/AhSuite.png",
+  "title": "AhSuite"
+ },
+ {
+  "cat": "Logo",
+  "sub": "",
+  "img": "images/Logo/DLS.png",
+  "title": "DLS"
+ },
+ {
+  "cat": "Logo",
+  "sub": "",
+  "img": "images/Logo/Ethical Digital.png",
+  "title": "Ethical Digital"
+ },
+ {
+  "cat": "Logo",
+  "sub": "",
+  "img": "images/Logo/Guitar World.png",
+  "title": "Guitar World"
+ },
+ {
+  "cat": "Logo",
+  "sub": "",
+  "img": "images/Logo/Jc Music School.png",
+  "title": "Jc Music School"
+ },
+ {
+  "cat": "Logo",
+  "sub": "",
+  "img": "images/Logo/Ta Coffee.png",
+  "title": "Ta Coffee"
  }
 ];
