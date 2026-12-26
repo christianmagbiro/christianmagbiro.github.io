@@ -49,6 +49,30 @@ window.WORKS = [
  },
  {
   "cat": "E-commerce Design",
+  "sub": "Brand Story",
+  "img": "images/E-commerce Design/Brand Story/3d energy Brand Story.jpg",
+  "title": "3d energy Brand Story"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Brand Story",
+  "img": "images/E-commerce Design/Brand Story/Blackmask Brand Story.jpg",
+  "title": "Blackmask Brand Story"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Brand Story",
+  "img": "images/E-commerce Design/Brand Story/Spinpro Brand Story.jpg",
+  "title": "Spinpro Brand Story"
+ },
+ {
+  "cat": "E-commerce Design",
+  "sub": "Brand Story",
+  "img": "images/E-commerce Design/Brand Story/Sundays For Dogs Brand Story.jpg",
+  "title": "Sundays For Dogs Brand Story"
+ },
+ {
+  "cat": "E-commerce Design",
   "sub": "Infographics",
   "img": "images/E-commerce Design/Infographics/3d Energy Infographics.jpg",
   "title": "3d Energy Infographics"
