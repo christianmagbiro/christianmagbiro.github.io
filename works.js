@@ -114,6 +114,42 @@ window.WORKS = [
   "title": "WahAcad Stay Positive"
  },
  {
+  "cat": "Thumbnail",
+  "sub": "",
+  "img": "images/Thumbnail/Chill music.png",
+  "title": "Chill music"
+ },
+ {
+  "cat": "Thumbnail",
+  "sub": "",
+  "img": "images/Thumbnail/City Pop.png",
+  "title": "City Pop"
+ },
+ {
+  "cat": "Thumbnail",
+  "sub": "",
+  "img": "images/Thumbnail/Graphic Designer.png",
+  "title": "Graphic Designer"
+ },
+ {
+  "cat": "Thumbnail",
+  "sub": "",
+  "img": "images/Thumbnail/Rio Brazil Vlog.png",
+  "title": "Rio Brazil Vlog"
+ },
+ {
+  "cat": "Thumbnail",
+  "sub": "",
+  "img": "images/Thumbnail/Shocking Discovery.png",
+  "title": "Shocking Discovery"
+ },
+ {
+  "cat": "Thumbnail",
+  "sub": "",
+  "img": "images/Thumbnail/You wont believe.png",
+  "title": "You wont believe"
+ },
+ {
   "cat": "Web Design",
   "sub": "",
   "img": "images/Web Design/Ahsuite.png",
