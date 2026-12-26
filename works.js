@@ -112,5 +112,23 @@ window.WORKS = [
   "sub": "",
   "img": "images/Social Media/WahAcad_Stay Positive.png",
   "title": "WahAcad Stay Positive"
+ },
+ {
+  "cat": "Web Design",
+  "sub": "",
+  "img": "images/Web Design/Ahsuite.png",
+  "title": "Ahsuite"
+ },
+ {
+  "cat": "Web Design",
+  "sub": "",
+  "img": "images/Web Design/Papsmobilecarwash.jpg",
+  "title": "Papsmobilecarwash"
+ },
+ {
+  "cat": "Web Design",
+  "sub": "",
+  "img": "images/Web Design/Stottcustomhomes.png",
+  "title": "Stottcustomhomes"
  }
 ];
