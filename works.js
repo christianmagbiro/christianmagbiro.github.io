@@ -6,12 +6,6 @@ window.WORKS = [
   "title": "NF"
  },
  {
-  "cat": "E-commerce Design",
-  "sub": "Infographics",
-  "img": "images/E-commerce Design/Infographics/Ghost Infographics.jpg",
-  "title": "Ghost Infographics"
- },
- {
   "cat": "Email Design",
   "sub": "",
   "img": "images/Email Design/Peak Pulse Fitness.png",
