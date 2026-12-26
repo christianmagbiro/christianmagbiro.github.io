@@ -12,6 +12,36 @@ window.WORKS = [
   "title": "Ghost Infographics"
  },
  {
+  "cat": "Illustration",
+  "sub": "",
+  "img": "images/Illustration/Isometric Kalibo Aklan.png",
+  "title": "Isometric Kalibo Aklan"
+ },
+ {
+  "cat": "Illustration",
+  "sub": "",
+  "img": "images/Illustration/Kalibcons.png",
+  "title": "Kalibcons"
+ },
+ {
+  "cat": "Illustration",
+  "sub": "",
+  "img": "images/Illustration/MM's Pet Shop International Dog Day v1.png",
+  "title": "MM's Pet Shop International Dog Day v1"
+ },
+ {
+  "cat": "Illustration",
+  "sub": "",
+  "img": "images/Illustration/MM's Pet Shop International Dog Day v2.png",
+  "title": "MM's Pet Shop International Dog Day v2"
+ },
+ {
+  "cat": "Illustration",
+  "sub": "",
+  "img": "images/Illustration/Saxophone Ballet.jpg",
+  "title": "Saxophone Ballet"
+ },
+ {
   "cat": "Logo",
   "sub": "",
   "img": "images/Logo/4 Mountain Hiking.png",
