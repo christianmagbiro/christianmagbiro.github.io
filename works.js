@@ -82,5 +82,35 @@ window.WORKS = [
   "sub": "",
   "img": "images/Logo/Ta Coffee.png",
   "title": "Ta Coffee"
+ },
+ {
+  "cat": "Social Media",
+  "sub": "",
+  "img": "images/Social Media/Onfire_Mark1233.jpg",
+  "title": "Onfire Mark1233"
+ },
+ {
+  "cat": "Social Media",
+  "sub": "",
+  "img": "images/Social Media/OnFire_Undignified.jpg",
+  "title": "OnFire Undignified"
+ },
+ {
+  "cat": "Social Media",
+  "sub": "",
+  "img": "images/Social Media/Onfire_Vitamin Sing.jpg",
+  "title": "Onfire Vitamin Sing"
+ },
+ {
+  "cat": "Social Media",
+  "sub": "",
+  "img": "images/Social Media/WahAcad_Push Harder.png",
+  "title": "WahAcad Push Harder"
+ },
+ {
+  "cat": "Social Media",
+  "sub": "",
+  "img": "images/Social Media/WahAcad_Stay Positive.png",
+  "title": "WahAcad Stay Positive"
  }
 ];
