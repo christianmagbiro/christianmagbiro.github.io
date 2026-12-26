@@ -12,6 +12,36 @@ window.WORKS = [
   "title": "Ghost Infographics"
  },
  {
+  "cat": "Email Design",
+  "sub": "",
+  "img": "images/Email Design/Peak Pulse Fitness.png",
+  "title": "Peak Pulse Fitness"
+ },
+ {
+  "cat": "Email Design",
+  "sub": "",
+  "img": "images/Email Design/Rose Forever Black Friday.jpg",
+  "title": "Rose Forever Black Friday"
+ },
+ {
+  "cat": "Email Design",
+  "sub": "",
+  "img": "images/Email Design/Roseforever 60%.jpg",
+  "title": "Roseforever 60%"
+ },
+ {
+  "cat": "Email Design",
+  "sub": "",
+  "img": "images/Email Design/Roseforever Christmas.jpg",
+  "title": "Roseforever Christmas"
+ },
+ {
+  "cat": "Email Design",
+  "sub": "",
+  "img": "images/Email Design/SoleSphere.png",
+  "title": "SoleSphere"
+ },
+ {
   "cat": "Illustration",
   "sub": "",
   "img": "images/Illustration/Isometric Kalibo Aklan.png",
